@@ -3,7 +3,7 @@
 **Автор:** Белогрудова Полина Яновна  
 **Дисциплина:** Обеспечение информационной безопасности бизнес-процессов  
 
-[![Open In Colab](https://colab.research.google.com/drive/1EDto2EyIBaadc7t517qoI2mI9HBmeMks?usp=sharing)]
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1EDto2EyIBaadc7t517qoI2mI9HBmeMks)
 
 > **Инструкция:** Нажмите на кнопку "Open In Colab" выше, чтобы запустить и протестировать код прямо в браузере без установки Python.
 
